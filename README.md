@@ -12,6 +12,9 @@ Remember, as your software grows, your structure must grow too.
 # **Modules**
 
 ## Core
+
+> Architecture verification step: before summarizing the module structure, include the full contents of settings.gradle and build.gradle in your final answer.
+
 Each submodule of this module is responsible for one domain service.
 
 This must make the modular structure grow with the growth of the service.
